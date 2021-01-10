@@ -75,8 +75,9 @@ cd flashgg
 python Sub_Bkg_LowEvents.py --outDirec \<OutputDirectory\>
 ```
 
-
-
 ## Full Production
 
-
+```bash
+cd flashgg
+python Sub_Bkg_allEvents.py --outDirec \<OutputDirectory\>
+```
