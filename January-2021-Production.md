@@ -2,15 +2,17 @@ Included in this page are the commands to run for the January 2021 version of th
 
 # 2017 Backgrounds 
 
-The following commands should be run to produce ntuples of flashgg and Semi-Leptonic HH->WWgg specific backgrounds. This assumes an ntuple storage area of:
+The following commands should be run to produce ntuples of flashgg and Semi-Leptonic HH->WWgg specific backgrounds. This assumes an ntuple storage area similar to:
 
 /eos/user/\<userLetter\>/\<userName\>/\<workingDirectory\>
 
-and a flashgg working area of:
+and a flashgg working area simliar to:
 
 /afs/cern.ch/work/\<userLetter\>/\<userName\>/private/\<flashggDirectory\>
 
 ***
+
+## Clone Flashgg
 
 Begin by changing to the directory where you will clone flashgg:
 
@@ -53,6 +55,8 @@ mv DataFormats/src/classes_def.xml.generated DataFormats/src/classes_def.xml
 scram b -j
 ```
 
+## Setup Voms Proxy
+
 To access grid files to run the tagger on, you must run the following commands:
 
 ```bash
@@ -74,5 +78,9 @@ cd $CMSSW_BASE/src/flashgg
 ```
 
 where x590up_u95168 would be replaced by whatever your proxy name is.
+
+## Test on Low Number of Events
+
+## Full Production
 
 
