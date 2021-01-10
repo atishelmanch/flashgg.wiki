@@ -81,6 +81,12 @@ where x590up_u95168 would be replaced by whatever your proxy name is.
 
 ## Test on Low Number of Events
 
+```bash
+cd flashgg
+```
+
+
+
 ## Full Production
 
 
