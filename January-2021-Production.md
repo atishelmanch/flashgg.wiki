@@ -81,8 +81,11 @@ where x590up_u95168 would be replaced by whatever your proxy name is.
 
 ## Test on Low Number of Events
 
+Assuming you have a directory: /eos/user/\<userLetter\>/\<userName\>/\<workingDirectory\>, you can submit low events with:
+
 ```bash
 cd flashgg
+python Sub_Bkg_LowEvents.py --outDirec /eos/user/\<userLetter\>/\<userName\>/\<workingDirectory\>/\<lowEventsDirectory\>
 ```
 
 
