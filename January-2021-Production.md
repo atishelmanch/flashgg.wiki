@@ -1,16 +1,4 @@
-Included in this page are the commands to run for the January 2021 version of the Run 2 HH->WWgg ntuple production. 
-
 # 2017 Backgrounds 
-
-The following commands should be run to produce ntuples of flashgg and Semi-Leptonic HH->WWgg specific backgrounds. This assumes an ntuple storage area similar to:
-
-/eos/user/\<userLetter\>/\<userName\>/\<workingDirectory\>
-
-and a flashgg working area simliar to:
-
-/afs/cern.ch/work/\<userLetter\>/\<userName\>/private/\<flashggDirectory\>
-
-***
 
 ## Clone Flashgg
 
@@ -60,6 +48,7 @@ scram b -j
 To access grid files to run the tagger on, you must run the following commands:
 
 ```bash
+cd flashgg
 cmsenv
 voms-proxy-init --voms cms --valid 168:00
 ```
@@ -81,11 +70,9 @@ where x590up_u95168 would be replaced by whatever your proxy name is.
 
 ## Test on Low Number of Events
 
-Assuming you have a directory: /eos/user/\<userLetter\>/\<userName\>/\<workingDirectory\>, you can submit low events with:
-
 ```bash
 cd flashgg
-python Sub_Bkg_LowEvents.py --outDirec /eos/user/\<userLetter\>/\<userName\>/\<workingDirectory\>/\<lowEventsDirectory\>
+python Sub_Bkg_LowEvents.py --outDirec \<OutputDirectory\>
 ```
 
 
