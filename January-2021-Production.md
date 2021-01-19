@@ -1,6 +1,4 @@
-# 2017 Backgrounds 
-
-## Clone Flashgg
+# Clone Flashgg
 
 Begin by changing to the directory where you will clone flashgg:
 
@@ -43,7 +41,7 @@ mv DataFormats/src/classes_def.xml.generated DataFormats/src/classes_def.xml
 scram b -j
 ```
 
-## Setup Voms Proxy
+# Setup Voms Proxy
 
 To access grid files to run the tagger on, you must run the following commands:
 
@@ -68,6 +66,8 @@ cd $CMSSW_BASE/src/flashgg
 
 where x590up_u95168 would be replaced by whatever your proxy name is.
 
+# 2017 Backgrounds
+
 ## Test on Low Number of Events
 
 ```bash
@@ -80,4 +80,20 @@ python Sub_Bkg_LowEvents.py --outDirec \<OutputDirectory\>
 ```bash
 cd flashgg
 python Sub_Bkg_allEvents.py --outDirec \<OutputDirectory\>
+```
+
+# 2018 NLO 
+
+## Low Events 
+
+```bash
+cd flashgg
+python Sub_2018-NLO_LowEvents.py --outDirec \<OutputDirectory\>
+```
+
+## Full Production
+
+```bash
+cd flashgg
+python Sub_2018-NLO_allEvents.py --outDirec \<OutputDirectory\>
 ```
